@@ -110,7 +110,7 @@ startButton.addEventListener("click",()=>{
     modal.style.display="none";
     intervalId = setInterval(()=>{
     render();    
-    },300);
+    },230);
     timerIntervalId = setInterval(()=>{
         let [min,sec] = time.split("-").map(Number)
         if(sec==59){
@@ -151,7 +151,7 @@ snake=[{x:1,y:3}]
 food={x:Math.floor(Math.random() * rows),y:Math.floor(Math.random() * cols)};
 intervalId = setInterval(()=>{
     render();    
-    },300);
+    },230);
 
 
 }
