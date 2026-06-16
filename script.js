@@ -160,14 +160,19 @@ intervalId = setInterval(()=>{
 
 
 
-addEventListener("keydown",(event)=>{
-    if(event.key == "ArrowUp"){
-        direction="up"
-    }else if(event.key == "ArrowRight"){
-        direction="right"
-    }else if(event.key == "ArrowLeft"){
-        direction="left"
-    }else if(event.key == "ArrowDown"){
-        direction="down"
+addEventListener("keydown", (event) => {
+    const key = event.key.toLowerCase();
+
+    if ((key === "arrowup" || key === "w") && direction !== "down") {
+        direction = "up";
+    } 
+    else if ((key === "arrowright" || key === "d") && direction !== "left") {
+        direction = "right";
+    } 
+    else if ((key === "arrowleft" || key === "a") && direction !== "right") {
+        direction = "left";
+    } 
+    else if ((key === "arrowdown" || key === "s") && direction !== "up") {
+        direction = "down";
     }
-})
+});
